@@ -13,6 +13,8 @@ __pycache__/
 .venv/
 venv/
 env/
+.vscode/
 
 # 환경 변수 파일 (API 키 등 민감 정보)
 .env
+.DS_Store
